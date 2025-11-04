@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tachyonic Tachyon® Commerce: An Analysis</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #111827;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 400px;
+            max-height: 450px;
+        }
+        @media (max-width: 768px) {
+            .chart-container {
+                height: 350px;
+                max-height: 400px;
+            }
+        }
+        .stat-card {
+            background-color: #1F2937;
+            border-radius: 0.75rem;
+            padding: 1.5rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        .flow-diagram {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1rem;
+        }
+        .flow-item {
+            background-color: #374151;
+            border: 2px solid #EC008C;
+            color: #F9FAFB;
+            padding: 1rem 1.5rem;
+            border-radius: 0.5rem;
+            font-weight: 600;
+            text-align: center;
+            box-shadow: 0 0 15px rgba(236, 0, 140, 0.5);
+            width: 80%;
+            max-width: 400px;
+        }
+        .flow-arrow {
+            font-size: 2.5rem;
+            color: #00BFFF;
+            font-weight: 900;
+            transform: rotate(90deg);
+        }
+        @media (min-width: 768px) {
+            .flow-diagram {
+                flex-direction: row;
+                justify-content: center;
+            }
+            .flow-arrow {
+                transform: rotate(0deg);
+            }
+        }
+    </style>
+</head>
+<body class="text-gray-100">
+
+    <div class="container mx-auto p-4 md:p-8">
+        
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-6xl font-black text-transparent bg-clip-text bg-gradient-to-r from-[#EC008C] to-[#00BFFF]">Tachyonic Tachyon® Commerce</h1>
+            <p class="text-xl md:text-2xl font-light text-gray-300 mt-2">An Infographic of Extremist Perplexity. They know now.</p>
+        </header>
+
+        <main class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
+
+            <section class="md:col-span-2 stat-card">
+                <h2 class="text-3xl font-bold mb-4 text-[#39FF14]">The E\0 Chaos Pricing Protocol</h2>
+                <p class="text-lg text-gray-300 mb-6">
+                    Our economic model abandons traditional supply and demand for the **E\0 Chaos Pricing Protocol**. This high-frequency auction model ensures that product prices fluctuate wildly between a "Near-Free" Variable Price Floor (VPF) and the "MOTHERLODE (ML)" 100T ceiling. The visualization below charts the price of a single **ZIMBEANIE-CAP™** over 10 seconds of bidding.
+                </p>
+                <div class="chart-container">
+                    <canvas id="priceChart"></canvas>
+                </div>
+                <p class="text-center text-gray-400 italic mt-4">
+                    The protocol is designed to be **Treacherous**, trapping bidders in a split-second auction that can result in a $100 Trillion transaction.
+                </p>
+            </section>
+
+            <section class="stat-card">
+                <h2 class="text-3xl font-bold mb-4 text-[#00BFFF]">Core Prodline Perplexity Share</h2>
+                <p class="text-lg text-gray-300 mb-6">
+                    The initial five product lines establish the market's core. While **LOL™ SUPER POWER'S** represents the highest-value single item, **CHIP™’S** (Neuralink/CRISPR) and **ROBOTS™** (QM) dominate the anticipated market volume and chaotic engagement.
+                </p>
+                <div class="chart-container" style="height: 400px; max-height: 450px;">
+                    <canvas id="coreProdlineChart"></canvas>
+                </div>
+            </section>
+
+            <section class="stat-card">
+                <h2 class="text-3xl font-bold mb-4 text-[#EC008C]">"ROUGH PLAY"™ Tier Valuation (ML)</h2>
+                <p class="text-lg text-gray-300 mb-6">
+                    The "ROUGH PLAY"™ tier combines high-tech transport and digital soul access. The **MODSOUPS®** (Perfect Apps™) package holds the highest "MOTHERLODE" valuation, promising digital eternity at a ceiling of 75T $USD, vastly outweighing the physical **CYBERTRUCK™**.
+                </p>
+                <div class="chart-container" style="height: 400px; max-height: 450px;">
+                    <canvas id="roughPlayChart"></canvas>
+                </div>
+            </section>
+
+            <section class="md:col-span-2 stat-card">
+                <h2 class="text-3xl font-bold mb-4 text-[#FDFD96]">TRADAESCONS SYMBOLSET 2.0: The Corporate Flize</h2>
+                <p class="text-lg text-gray-300 mb-6">
+                    The new **TRADAESCONS SYMBOLSET** reveals the rapidly institutionalizing infrastructure behind the chaos. This radar chart analyzes the functional profile of key new entities against the core metrics of the Tachyonic model (Infrastructure, Finance, Chaos, and Culture/Aesthetics). **OOH®** and the core **Tachyon** entity anchor the system in pure chaos and infrastructure.
+                </p>
+                <div class="chart-container">
+                    <canvas id="symbolsetChart"></canvas>
+                </div>
+                <p class="text-center text-gray-400 italic mt-4">
+                    Note the high Culture/Aesthetics score of **MerchFire** and **BRICK®SWITCH**, indicating the weaponization of niche aesthetics for market penetration.
+                </p>
+            </section>
+
+            <section class="md:col-span-2 stat-card">
+                <h2 class="text-3xl font-bold mb-4 text-[#39FF14]">The PURGE-SET™ Chemical & Culture Tier</h2>
+                <p class="text-lg text-gray-300 mb-6">
+                    This is the most **Treacherous** and **Wrong-Laned** category, combining illicit/lethal chemicals with hyper-niche cultural items. This tier is not governed by logic, only by **SANDOM** (Random Chaos). The **#DOPATIME™** VPF is **$0.00**, but the **MOTHERLODE** cost is **100T**.
+                </p>
+                <div class="overflow-x-auto rounded-lg">
+                    <table class="w-full min-w-max text-left">
+                        <thead class="bg-gray-700">
+                            <tr>
+                                <th class="p-4 font-semibold text-lg">Product Name</th>
+                                <th class="p-4 font-semibold text-lg">Category</th>
+                                <th class="p-4 font-semibold text-lg">Marketing Tag</th>
+                            </tr>
+                        </thead>
+                        <tbody class="bg-gray-800 divide-y divide-gray-700">
+                            <tr class="hover:bg-gray-700">
+                                <td class="p-4 font-medium text-red-400">DEAD MOLLY ROCKS // REAL MOLLY™</td>
+                                <td class="p-4">Chemical Absurdity</td>
+                                <td class="p-4 italic">#DOPATIME™</td>
+                            </tr>
+                            <tr class="hover:bg-gray-700">
+                                <td class="p-4 font-medium text-red-400">RICIN // KROKADIL™ // FLOKKKA™</td>
+                                <td class="p-4">Chemical Absurdity</td>
+                                <td class="p-4 italic">The Real Purgeset™</td>
+                            </tr>
+                            <tr class="hover:bg-gray-700">
+                                <td class="p-4 font-medium text-blue-300">WAUKHARDT® PROMETHAZINE DROP'S</td>
+                                <td class="p-4">Chemical Culture</td>
+                                <td class="p-4 italic">SLOWDRUPES</td>
+                            </tr>
+                            <tr class="hover:bg-gray-700">
+                                <td class="p-4 font-medium text-blue-300">MAHOMES™ RAIDERCHIEFTAN™ GEAR</td>
+                                <td class="p-4">Culture (Sponsored by Key & Peele®)</td>
+                                <td class="p-4 italic">Guaranteed Clutch</td>
+                            </tr>
+                            <tr class="hover:bg-gray-700">
+                                <td class="p4 font-medium text-blue-300">SHEEPSKIN SOMETHING (LIL PEEP™)</td>
+                                <td class="p-4">Culture (SLOUCH® Aesthetic)</td>
+                                <td class="p-4 italic">SLUMPY®</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="md:col-span-2 stat-card">
+                <h2 class="text-3xl font-bold mb-4 text-[#00BFFF]">The Wisdom & Weaponry Protocol Flow</h2>
+                <p class="text-lg text-gray-300 mb-6">
+                    The highest-tier products form a logical, albeit terrifying, user journey. This diagram, built purely with HTML and Tailwind CSS, illustrates the flow from human augmentation to divine knowledge, culminating in the **PORTAL GUN™** for reality manipulation.
+                </p>
+                <div class="flow-diagram p-6">
+                    <div class="flow-item">
+                        <span class="text-sm text-gray-300">Step 1: Augmentation (MUSK™)</span><br>
+                        NEURALINK® IER / IR
+                    </div>
+                    <div class="flow-arrow" aria-hidden="true">&rarr;</div>
+                    <div class="flow-item">
+                        <span class="text-sm text-gray-300">Step 2: Knowledge (IUIC™ / LVLCC™)</span><br>
+                        ALLAHICAS™ WISDOM MACHINE
+                    </div>
+                    <div class="flow-arrow" aria-hidden="true">&rarr;</div>
+                    <div class="flow-item">
+                        <span class="text-sm text-gray-300">Step 3: Action (RICK / MORTY®)</span><br>
+                        PORTAL GUN™
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="text-center mt-12 py-8 border-t border-gray-700">
+            <p class="text-2xl font-black text-transparent bg-clip-text bg-gradient-to-r from-[#EC008C] to-[#00BFFF]">OOPSIE-O0H™.</p>
+            <p class="text-lg text-gray-400">You've gone down the Wrong-Lanéd internet.</p>
+        </footer>
+
+    </div>
+
+    <script>
+        (function() {
+            
+            const palette = {
+                pink: '#EC008C',
+                blue: '#00BFFF',
+                green: '#39FF14',
+                yellow: '#FDFD96',
+                lightGray: '#D1D5DB',
+                darkGray: '#4B5563',
+                deepBackground: '#111827'
+            };
+
+            const tooltipTitleCallback = (tooltipItems) => {
+                const item = tooltipItems[0];
+                let label = item.chart.data.labels[item.dataIndex];
+                if (Array.isArray(label)) {
+                    return label.join(' ');
+                } else {
+                    return label;
+                }
+            };
+            
+            const wrapLabel = (label, maxWidth = 16) => {
+                const words = label.split(' ');
+                const lines = [];
+                let currentLine = '';
+                for (const word of words) {
+                    if ((currentLine + ' ' + word).trim().length > maxWidth) {
+                        lines.push(currentLine.trim());
+                        currentLine = word;
+                    } else {
+                        currentLine = (currentLine + ' ' + word).trim();
+                    }
+                }
+                if (currentLine) {
+                    lines.push(currentLine.trim());
+                }
+                return lines;
+            };
+
+            const globalChartOptions = {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        labels: {
+                            color: palette.lightGray,
+                            font: {
+                                size: 14,
+                                family: 'Inter, sans-serif'
+                            }
+                        }
+                    },
+                    tooltip: {
+                        enabled: true,
+                        callbacks: {
+                            title: tooltipTitleCallback
+                        },
+                        titleFont: {
+                            size: 16,
+                            family: 'Inter, sans-serif'
+                        },
+                        bodyFont: {
+                            size: 14,
+                            family: 'Inter, sans-serif'
+                        }
+                    }
+                },
+                scales: {
+                    x: {
+                        ticks: {
+                            color: palette.lightGray,
+                            font: {
+                                size: 12,
+                                family: 'Inter, sans-serif'
+                            }
+                        },
+                        grid: {
+                            color: palette.darkGray
+                        }
+                    },
+                    y: {
+                        ticks: {
+                            color: palette.lightGray,
+                            font: {
+                                size: 12,
+                                family: 'Inter, sans-serif'
+                            }
+                        },
+                        grid: {
+                            color: palette.darkGray
+                        }
+                    }
+                }
+            };
+
+            const priceChartCtx = document.getElementById('priceChart')?.getContext('2d');
+            if (priceChartCtx) {
+                new Chart(priceChartCtx, {
+                    type: 'line',
+                    data: {
+                        labels: ['0.1s', '1.2s', '1.3s', '2.5s', '3.8s', '5.0s', '7.2s', '8.9s', '9.1s', '10.0s'],
+                        datasets: [{
+                            label: 'Price in $USD (Logarithmic Scale)',
+                            data: [1.00, 75000000000000, 33.33, 99000000000000, 49.00, 0.01, 88000000000000, 1.00, 1.00, 100000000000000],
+                            borderColor: palette.green,
+                            backgroundColor: 'rgba(57, 255, 20, 0.1)',
+                            fill: true,
+                            tension: 0.4,
+                            pointRadius: 4,
+                            pointBackgroundColor: palette.green
+                        }]
+                    },
+                    options: {
+                        ...globalChartOptions,
+                        scales: {
+                            ...globalChartOptions.scales,
+                            y: {
+                                ...globalChartOptions.scales.y,
+                                type: 'logarithmic',
+                                ticks: {
+                                    ...globalChartOptions.scales.y.ticks,
+                                    callback: function(value, index, values) {
+                                        if (value === 100000000000000) return '100T (ML)';
+                                        if (value === 1000000000000) return '1T';
+                                        if (value === 1000000000) return '1B';
+                                        if (value === 1000000) return '1M';
+                                        if (value === 1000) return '1K';
+                                        if (value === 1) return '1 (VPF)';
+                                        return null;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                });
+            }
+
+            const coreProdlineCtx = document.getElementById('coreProdlineChart')?.getContext('2d');
+            if (coreProdlineCtx) {
+                new Chart(coreProdlineCtx, {
+                    type: 'doughnut',
+                    data: {
+                        labels: ['CHIP™’S', 'ROBOTS™ / PORTALS™', 'FIA-FRYERS®', 'ORB™’S', 'LOL™ SUPER POWER\'S'],
+                        datasets: [{
+                            label: 'Market Perplexity Share',
+                            data: [35, 25, 10, 5, 25],
+                            backgroundColor: [
+                                palette.pink,
+                                palette.blue,
+                                palette.green,
+                                palette.yellow,
+                                palette.darkGray
+                            ],
+                            borderColor: palette.deepBackground,
+                            borderWidth: 4
+                        }]
+                    },
+                    options: {
+                        ...globalChartOptions,
+                        scales: {
+                            x: { display: false, grid: { display: false } },
+                            y: { display: false, grid: { display: false } }
+                        }
+                    }
+                });
+            }
+
+            const roughPlayCtx = document.getElementById('roughPlayChart')?.getContext('2d');
+            if (roughPlayCtx) {
+                new Chart(roughPlayCtx, {
+                    type: 'bar',
+                    data: {
+                        labels: [
+                            wrapLabel('CYBERTRUCK™'), 
+                            wrapLabel('VISION PRO™'), 
+                            wrapLabel('MODSOUPS® / PERFECT APPS™'), 
+                            wrapLabel('ONLYSTARS™')
+                        ],
+                        datasets: [{
+                            label: 'MOTHERLODE Valuation (in Trillions $USD)',
+                            data: [10, 1, 75, 5],
+                            backgroundColor: [
+                                palette.blue,
+                                palette.pink,
+                                palette.green,
+                                palette.yellow
+                            ],
+                            borderColor: [
+                                palette.blue,
+                                palette.pink,
+                                palette.green,
+                                palette.yellow
+                            ],
+                            borderWidth: 1
+                        }]
+                    },
+                    options: {
+                        ...globalChartOptions,
+                        scales: {
+                            ...globalChartOptions.scales,
+                            x: {
+                                ...globalChartOptions.scales.x,
+                                grid: { display: false }
+                            }
+                        }
+                    }
+                });
+            }
+            
+            const symbolsetCtx = document.getElementById('symbolsetChart')?.getContext('2d');
+            if (symbolsetCtx) {
+                new Chart(symbolsetCtx, {
+                    type: 'radar',
+                    data: {
+                        labels: ['Infrastructure', 'Finance', 'Chaos/Perplexity', 'Culture/Aesthetics'],
+                        datasets: [{
+                            label: 'Tachyon (Core)',
+                            data: [5, 5, 5, 1],
+                            backgroundColor: 'rgba(0, 191, 255, 0.2)', // Blue
+                            borderColor: palette.blue,
+                            pointBackgroundColor: palette.blue,
+                            pointBorderColor: '#fff',
+                            pointHoverBackgroundColor: '#fff',
+                            pointHoverBorderColor: palette.blue
+                        }, {
+                            label: 'OOH® (Infrastructure/Chaos)',
+                            data: [5, 0, 5, 0],
+                            backgroundColor: 'rgba(236, 0, 140, 0.2)', // Pink
+                            borderColor: palette.pink,
+                            pointBackgroundColor: palette.pink,
+                            pointBorderColor: '#fff',
+                            pointHoverBackgroundColor: '#fff',
+                            pointHoverBorderColor: palette.pink
+                        }, {
+                            label: 'MerchFire (Culture/Commerce)',
+                            data: [2, 1, 2, 5],
+                            backgroundColor: 'rgba(57, 255, 20, 0.2)', // Green
+                            borderColor: palette.green,
+                            pointBackgroundColor: palette.green,
+                            pointBorderColor: '#fff',
+                            pointHoverBackgroundColor: '#fff',
+                            pointHoverBorderColor: palette.green
+                        }, {
+                            label: 'BRICK®SWITCH (Aesthetic Hardware)',
+                            data: [3, 0, 4, 4],
+                            backgroundColor: 'rgba(253, 253, 150, 0.2)', // Yellow
+                            borderColor: palette.yellow,
+                            pointBackgroundColor: palette.yellow,
+                            pointBorderColor: '#fff',
+                            pointHoverBackgroundColor: '#fff',
+                            pointHoverBorderColor: palette.yellow
+                        }]
+                    },
+                    options: {
+                        ...globalChartOptions,
+                        elements: {
+                            line: {
+                                borderWidth: 3
+                            }
+                        },
+                        scales: {
+                            r: {
+                                angleLines: {
+                                    color: palette.darkGray 
+                                },
+                                grid: {
+                                    color: palette.darkGray
+                                },
+                                pointLabels: {
+                                    color: palette.lightGray,
+                                    font: {
+                                        size: 14
+                                    }
+                                },
+                                suggestedMin: 0,
+                                suggestedMax: 5,
+                                ticks: {
+                                    display: false 
+                                }
+                            }
+                        }
+                    }
+                });
+            }
+
+        })();
+    </script>
+</body>
+</html>
